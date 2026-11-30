@@ -2,10 +2,9 @@ import React from 'react';
 import { AlertTriangle } from 'lucide-react';
 import Link from 'next/link';
 
-
 const ProjectNotFound = () => {
     return (
-        <div className="min-h-screen flex items-center justify-center bg-gradient-to-b from-gray-100 to-gray-200 p-4">
+        <div className="min-h-screen flex items-center justify-center from-gray-100 to-gray-200 p-4">
             <div className="text-center bg-white shadow-2xl rounded-2xl p-8 md:p-12 lg:p-16 transform transition-all duration-500 hover:scale-105">
                 <div className="flex justify-center mb-6">
                     <AlertTriangle
