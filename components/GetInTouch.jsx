@@ -11,7 +11,7 @@ const CONTACT_ROWS = [
 
 const GetInTouch = () => {
   return (
-    <section className="relative w-full h-screen min-h-[640px] bg-[#F4F1EA]">
+    <section className="relative w-full h-screen bg-[#F4F1EA]">
       <div className="grid grid-cols-1 md:grid-cols-2 h-full">
         {/* ============ LEFT: CONTENT PANEL ============ */}
         <motion.div
@@ -22,7 +22,7 @@ const GetInTouch = () => {
           transition={{ duration: 0.6 }}
         >
           <motion.span
-            className={`${styles.monoLabel} text-[10px] tracking-[0.3em] text-white/45 mb-5`}
+            className={`${styles.monoLabel} text-[10px] tracking-[0.3em] text-white/45 mb-5 mt-15`}
             initial={{ opacity: 0 }}
             whileInView={{ opacity: 1 }}
             viewport={{ once: true }}
@@ -71,9 +71,6 @@ const GetInTouch = () => {
                   whileHover={row.href ? { x: 4 } : {}}
                   transition={{ duration: 0.2 }}
                 >
-                  <span className={`${styles.monoLabel} ${styles.contactIndex}`}>
-                    {String(i + 1).padStart(2, '0')}
-                  </span>
                   <span className={styles.contactLabel}>{row.label}</span>
                   <span className={styles.contactValue}>{row.value}</span>
                   {row.href && (
@@ -100,7 +97,7 @@ const GetInTouch = () => {
             style={{ backgroundImage: "url('/images/home/getinTouch.jpg')" }}
           />
           {/* thin fade toward the panel seam, no full tint */}
-          <div className="absolute inset-0 bg-gradient-to-r from-black/15 via-transparent to-transparent md:bg-gradient-to-l" />
+          <div className="absolute inset-0 from-black/15 via-transparent to-transparent md:bg-gradient-to-l" />
         </motion.div>
       </div>
     </section>

@@ -6,7 +6,7 @@ import Link from 'next/link';
 
 const PANELS = [
   {
-    sheet: 'SHEET 01',
+    sheet: '01',
     label: 'Architectural Design',
     alt: 'Modern architectural building facade',
     src: '/images/projects/TATAPOWERCOMPANYLIMITEDVERSOVA/3.png',
@@ -14,7 +14,7 @@ const PANELS = [
     priority: true,
   },
   {
-    sheet: 'SHEET 02',
+    sheet: '02',
     label: 'Interior Design',
     alt: "Interior of Ae'o Ward Village",
     src: '/images/portfolio/interior.jpeg',
@@ -22,7 +22,7 @@ const PANELS = [
     priority: true,
   },
   {
-    sheet: 'SHEET 03',
+    sheet: '03',
     label: 'Civil Construction',
     alt: 'Civil construction project',
     src: '/images/portfolio/civil.jpg',
@@ -148,10 +148,6 @@ export default function Portfolio() {
         {/* Portfolio title block */}
         <div className="flex flex-col gap-6 border border-[#1B1B18]/15 bg-[#1B1B18] px-5 py-6 text-[#E7E5DE] sm:px-8 sm:py-8 lg:col-span-12 lg:flex-row lg:items-center lg:justify-between lg:px-10">
           <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:gap-8 lg:gap-10">
-            <span className="font-mono text-xs tracking-[0.2em] text-[#E7E5DE]/50">
-              SHEET 01–03
-            </span>
-
             <p className="max-w-md text-xl font-medium leading-snug sm:text-2xl">
               A portfolio built on scope, scale, and site.
             </p>

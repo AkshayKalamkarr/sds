@@ -129,15 +129,13 @@ const HeroCarousel = () => {
           return (
             <div
               key={image.id}
-              className={`absolute inset-0 transition-opacity ease-out ${
-                isActive ? "z-10 opacity-100" : "z-0 opacity-0"
-              }`}
+              className={`absolute inset-0 transition-opacity ease-out ${isActive ? "z-10 opacity-100" : "z-0 opacity-0"
+                }`}
               aria-hidden={!isActive}
             >
               <div
-                className={`h-full w-full ${
-                  isActive ? "animate-[kenburns_8s_ease-out_forwards]" : ""
-                }`}
+                className={`h-full w-full ${isActive ? "animate-[kenburns_8s_ease-out_forwards]" : ""
+                  }`}
               >
                 <Image
                   src={image.url}
@@ -168,13 +166,17 @@ const HeroCarousel = () => {
       />
 
       {/* ================= LOGO (soft spotlight, no box) ================= */}
+
+
       <div
-        className={`absolute left-5 top-5 z-50 transition-all duration-700 sm:left-9 sm:top-7 lg:left-14 lg:top-9 ${
-          isLoaded ? "translate-y-0 opacity-100" : "-translate-y-6 opacity-0"
-        }`}
+        className={`fixed left-5 top-5 z-50 transition-all duration-700 sm:left-9 sm:top-7 lg:left-14 lg:top-9 ${isLoaded
+          ? "translate-y-0 opacity-100"
+          : "-translate-y-6 opacity-0"
+          }`}
       >
         <div className="relative flex items-center justify-center p-3 sm:p-4 lg:p-5">
-          {/* Warm outer glow that matches the orange in the logo */}
+
+          {/* Warm outer glow */}
           <span
             aria-hidden="true"
             className="pointer-events-none absolute -inset-6 rounded-full blur-2xl sm:-inset-8"
@@ -184,7 +186,7 @@ const HeroCarousel = () => {
             }}
           />
 
-          {/* Feathered white spotlight: no hard edge, so dark letters stand out */}
+          {/* Feathered white spotlight */}
           <span
             aria-hidden="true"
             className="pointer-events-none absolute inset-0 rounded-full"
@@ -201,11 +203,16 @@ const HeroCarousel = () => {
             width={240}
             height={160}
             priority
-            className="relative h-12 object-contain sm:h-16 sm:w-24 lg:h-20 lg:w-32"
-            style={{ filter: "drop-shadow(0 1px 3px rgba(0,0,0,0.25))" }}
+            className="relative h-12 w-auto object-contain sm:h-16 sm:w-24 lg:h-20 lg:w-32"
+            style={{
+              filter: "drop-shadow(0 1px 3px rgba(0,0,0,0.25))",
+            }}
           />
+
         </div>
       </div>
+
+
 
       {/* ================= MAIN CONTENT (left aligned, bottom-heavy) ================= */}
       <div className="relative z-30 flex h-full items-end px-5 pb-24 sm:px-10 sm:pb-32 lg:px-16 lg:pb-36">
@@ -215,42 +222,35 @@ const HeroCarousel = () => {
             return (
               <div
                 key={`${image.id}-content`}
-                className={`${
-                  isActive
-                    ? "relative pointer-events-auto opacity-100"
-                    : "pointer-events-none absolute inset-0 opacity-0"
-                } transition-all duration-700`}
+                className={`${isActive
+                  ? "relative pointer-events-auto opacity-100"
+                  : "pointer-events-none absolute inset-0 opacity-0"
+                  } transition-all duration-700`}
               >
                 {/* Tag + counter row */}
                 <div
-                  className={`mb-4 flex flex-wrap items-center gap-3 transition-all delay-100 duration-700 sm:mb-5 sm:gap-4 ${
-                    isActive ? "translate-y-0 opacity-100" : "translate-y-4 opacity-0"
-                  }`}
+                  className={`mb-4 flex flex-wrap items-center gap-3 transition-all delay-100 duration-700 sm:mb-5 sm:gap-4 ${isActive ? "translate-y-0 opacity-100" : "translate-y-4 opacity-0"
+                    }`}
                 >
                   <span className="inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/10 px-3 py-1 text-[10px] font-medium uppercase tracking-[0.2em] text-white backdrop-blur-md sm:px-4 sm:py-1.5 sm:text-[11px] sm:tracking-[0.25em]">
                     <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
                     {image.tag}
                   </span>
-                  <span className="font-mono text-xs tracking-widest text-white/50">
-                    {String(currentIndex + 1).padStart(2, "0")} —{" "}
-                    {String(totalSlides).padStart(2, "0")}
-                  </span>
+
                 </div>
 
                 {/* Title */}
                 <h1
-                  className={`text-4xl font-boldleading-[1] tracking-tight text-white drop-shadow-2xl transition-all delay-150 duration-700 min-[400px]:text-5xl sm:text-6xl md:text-7xl lg:text-8xl ${
-                    isActive ? "translate-y-0 opacity-100" : "translate-y-8 opacity-0"
-                  }`}
+                  className={`text-4xl font-boldleading-[1] tracking-tight text-white drop-shadow-2xl transition-all delay-150 duration-700 min-[400px]:text-5xl sm:text-6xl md:text-7xl lg:text-8xl ${isActive ? "translate-y-0 opacity-100" : "translate-y-8 opacity-0"
+                    }`}
                 >
                   {image.subtitle}
                 </h1>
 
                 {/* Description + CTA */}
                 <div
-                  className={`mt-5 flex flex-col items-start gap-5 transition-all delay-200 duration-700 sm:mt-6 sm:flex-row sm:flex-wrap sm:items-center sm:gap-6 ${
-                    isActive ? "translate-y-0 opacity-100" : "translate-y-6 opacity-0"
-                  }`}
+                  className={`mt-5 flex flex-col items-start gap-5 transition-all delay-200 duration-700 sm:mt-6 sm:flex-row sm:flex-wrap sm:items-center sm:gap-6 ${isActive ? "translate-y-0 opacity-100" : "translate-y-6 opacity-0"
+                    }`}
                 >
                   <p className="max-w-md text-sm font-light leading-relaxed text-white/80 sm:text-base">
                     Civil Infrastructure • Horticulture • Construction — engineered
@@ -291,11 +291,10 @@ const HeroCarousel = () => {
               onMouseLeave={handleMouseLeave}
               aria-label={`Go to ${image.subtitle} slide`}
               aria-current={isActive}
-              className={`group relative overflow-hidden rounded-xl border transition-all duration-500 ${
-                isActive
-                  ? "h-20 w-32 border-white/80 shadow-2xl"
-                  : "h-14 w-24 border-white/20 opacity-60 hover:opacity-100"
-              }`}
+              className={`group relative overflow-hidden rounded-xl border transition-all duration-500 ${isActive
+                ? "h-20 w-32 border-white/80 shadow-2xl"
+                : "h-14 w-24 border-white/20 opacity-60 hover:opacity-100"
+                }`}
             >
               <Image
                 src={image.url}
@@ -305,9 +304,8 @@ const HeroCarousel = () => {
                 className="object-cover transition-transform duration-500 group-hover:scale-110"
               />
               <div
-                className={`absolute inset-0 transition-colors duration-500 ${
-                  isActive ? "bg-black/10" : "bg-black/40"
-                }`}
+                className={`absolute inset-0 transition-colors duration-500 ${isActive ? "bg-black/10" : "bg-black/40"
+                  }`}
               />
               {isActive && (
                 <span
@@ -336,9 +334,8 @@ const HeroCarousel = () => {
             aria-label={`Go to ${image.subtitle} slide`}
             aria-current={index === currentIndex}
             onClick={() => goToSlide(index)}
-            className={`h-2 rounded-full transition-all duration-500 ${
-              index === currentIndex ? "w-8 bg-white" : "w-2 bg-white/40"
-            }`}
+            className={`h-2 rounded-full transition-all duration-500 ${index === currentIndex ? "w-8 bg-white" : "w-2 bg-white/40"
+              }`}
           />
         ))}
       </div>

@@ -76,19 +76,9 @@ function Navbar({ className }) {
                 )}
             >
                 {/* ── Mobile / Tablet Header Bar ── */}
-                <div className="lg:hidden flex items-center justify-between px-4 py-3 bg-white dark:bg-gray-900 rounded-2xl shadow-lg border border-gray-100 dark:border-gray-800">
+                <div className="lg:hidden flex items-center justify-between px-5 py-3 rounded-2xl mt-3">
                     {/* Logo */}
                     <Link href="/" onClick={closeMenu} className="flex items-center gap-2">
-                        <div className="relative h-10 w-28 sm:w-32">
-                            <Image
-                                src="/images/home/SDSLOGO.png"
-                                alt="Logo"
-                                fill
-                                sizes="(max-width: 640px) 112px, 128px"
-                                priority
-                                className="object-contain"
-                            />
-                        </div>
                     </Link>
 
                     {/* Hamburger */}
@@ -96,7 +86,7 @@ function Navbar({ className }) {
                         onClick={toggleMenu}
                         aria-label={isMenuOpen ? "Close menu" : "Open menu"}
                         aria-expanded={isMenuOpen}
-                        className="p-2 rounded-xl bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-200 hover:bg-amber-100 dark:hover:bg-amber-900/40 hover:text-amber-600 transition-colors duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-amber-500"
+                        className="p-2 rounded-xl bg-gray-100 dark:bg-orange-800 text-gray-700 dark:text-gray-200 hover:bg-amber-100 dark:hover:bg-amber-900/40 hover:text-amber-600 transition-colors duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-amber-500"
                     >
                         {isMenuOpen ? <X className="w-5 h-5" /> : <MenuIcon className="w-5 h-5" />}
                     </button>
@@ -182,30 +172,9 @@ function Navbar({ className }) {
                     isMenuOpen ? "translate-x-0" : "-translate-x-full"
                 )}
             >
-                {/* Drawer Header */}
-                <div className="flex items-center justify-between px-6 py-4 border-b border-gray-100 dark:border-gray-800">
-                    <Link href="/" onClick={closeMenu}>
-                        <div className="relative h-10 w-28">
-                            <Image
-                                src="/images/home/urlLogo.png"
-                                alt="Logo"
-                                fill
-                                sizes="112px"
-                                className="object-contain"
-                            />
-                        </div>
-                    </Link>
-                    <button
-                        onClick={closeMenu}
-                        aria-label="Close menu"
-                        className="p-2 rounded-xl bg-gray-100 dark:bg-gray-800 text-gray-600 dark:text-gray-300 hover:bg-red-100 dark:hover:bg-red-900/30 hover:text-red-500 transition-colors duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-red-400"
-                    >
-                        <X className="w-5 h-5" />
-                    </button>
-                </div>
 
                 {/* Drawer Nav Items */}
-                <nav className="font-nav tracking-wide mt-4 flex flex-col px-6 pb-8 overflow-y-auto max-h-[calc(100vh-80px)]">
+                <nav className="font-nav tracking-wide mt-25 flex flex-col px-6 pb-8 overflow-y-auto max-h-[calc(100vh-80px)]">
                     <MobileMenuItem href="/" onClick={closeMenu}>Home</MobileMenuItem>
 
                     <MobileMenuDropdown
