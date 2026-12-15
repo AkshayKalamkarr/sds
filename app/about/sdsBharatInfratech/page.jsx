@@ -1,12 +1,8 @@
 'use client';
 
-
 import React from 'react';
 import Image from 'next/image';
-import {
-    motion,
-    useReducedMotion,
-} from 'framer-motion';
+import { motion, useReducedMotion } from 'framer-motion';
 
 import {
     FaBuilding,
@@ -474,20 +470,18 @@ const AboutUsPage = () => {
                                                 ? 0
                                                 : index * 0.05,
                                         }}
-                                        className={`relative lg:flex lg:w-full ${
-                                            isRight
+                                        className={`relative lg:flex lg:w-full ${isRight
                                                 ? 'lg:justify-end'
                                                 : 'lg:justify-start'
-                                        }`}
+                                            }`}
                                     >
                                         {/* Card */}
                                         <div className="w-full lg:w-[46%]">
                                             <div
-                                                className={`group relative rounded-[26px] border p-6 shadow-lg transition-all duration-500 sm:p-8 ${
-                                                    item.type === 'modern'
+                                                className={`group relative rounded-[26px] border p-6 shadow-lg transition-all duration-500 sm:p-8 ${item.type === 'modern'
                                                         ? 'border-amber-200 bg-amber-50 hover:shadow-amber-100'
                                                         : 'border-slate-200 bg-white hover:shadow-slate-200'
-                                                }`}
+                                                    }`}
                                             >
                                                 {/* Card number */}
                                                 <span className="absolute right-5 top-5 text-5xl font-black text-slate-100 sm:text-6xl">
@@ -497,19 +491,17 @@ const AboutUsPage = () => {
                                                 <div className="relative z-10">
                                                     {/* Header */}
                                                     <div
-                                                        className={`flex items-start gap-4 ${
-                                                            !isRight
+                                                        className={`flex items-start gap-4 ${!isRight
                                                                 ? 'lg:flex-row-reverse lg:text-right'
                                                                 : ''
-                                                        }`}
+                                                            }`}
                                                     >
                                                         <div
-                                                            className={`flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl text-xl ${
-                                                                item.type ===
-                                                                'modern'
+                                                            className={`flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl text-xl ${item.type ===
+                                                                    'modern'
                                                                     ? 'bg-amber-500 text-white'
                                                                     : 'bg-slate-950 text-amber-400'
-                                                            }`}
+                                                                }`}
                                                         >
                                                             {item.icon}
                                                         </div>
@@ -533,22 +525,20 @@ const AboutUsPage = () => {
 
                                                     {/* Subtitle */}
                                                     <p
-                                                        className={`mt-5 text-[11px] font-bold uppercase tracking-[0.15em] text-slate-500 sm:text-xs ${
-                                                            !isRight
+                                                        className={`mt-5 text-[11px] font-bold uppercase tracking-[0.15em] text-slate-500 sm:text-xs ${!isRight
                                                                 ? 'lg:text-right'
                                                                 : ''
-                                                        }`}
+                                                            }`}
                                                     >
                                                         {item.subtitle}
                                                     </p>
 
                                                     {/* Description */}
                                                     <p
-                                                        className={`mt-3 text-sm leading-7 text-slate-600 sm:text-base ${
-                                                            !isRight
+                                                        className={`mt-3 text-sm leading-7 text-slate-600 sm:text-base ${!isRight
                                                                 ? 'lg:text-right'
                                                                 : ''
-                                                        }`}
+                                                            }`}
                                                     >
                                                         {item.description}
                                                     </p>
