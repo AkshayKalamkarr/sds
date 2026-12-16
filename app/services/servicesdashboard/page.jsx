@@ -17,6 +17,12 @@ const portfolioItems = [
         shortName: 'Interior',
         description: 'Selected interior environments, corporate spaces and project-specific design solutions.',
         images: [
+            '/images/projects/DHARAVI/dharavi-1.jpg',
+            '/images/projects/DHARAVI/dharavi-2.jpg',
+            '/images/projects/DHARAVI/dharavi-3.jpg',
+            '/images/projects/DHARAVI/dharavi-4.jpg',
+            '/images/projects/DHARAVI/dharavi-5.jpg',
+            '/images/projects/DHARAVI/dharavi-6.jpg',
             '/images/projects/COACT/coact-1.jpg',
             '/images/projects/COACT/coact-11.jpg',
             '/images/projects/COACT/coact-14.jpg',
@@ -152,7 +158,17 @@ const portfolioItems = [
         name: 'Civil Construction',
         shortName: 'Civil',
         description: 'Construction and execution projects delivered with practical site experience and disciplined execution.',
-        images: [],
+        images: [
+            '/images/projects/TROMBAY-FACADE/1.jpeg',
+            // '/images/projects/TROMBAY-FACADE/2.jpeg',
+            '/images/projects/TROMBAY-FACADE/3.jpeg',
+            '/images/projects/TROMBAY-FACADE/4.jpeg',
+            '/images/projects/TROMBAY-FACADE/5.jpeg',
+            '/images/projects/TROMBAY-FACADE/6.jpeg',
+            // '/images/projects/TROMBAY-FACADE/7.jpeg',
+            '/images/projects/TROMBAY-FACADE/8.jpeg',
+            '/images/projects/TROMBAY-FACADE/9.jpeg',
+        ],
     },
 ];
 
@@ -319,8 +335,8 @@ export default function Home() {
                                         onClick={(e) => handleCategoryClick(item, e)}
                                         aria-current={isActive ? 'true' : undefined}
                                         className={`mx-2 flex h-9 items-center gap-2 rounded-full border px-4 text-[13px] transition-colors active:scale-95 ${isActive
-                                                ? 'border-[#C08A3E] bg-[#C08A3E] font-medium text-white'
-                                                : 'border-white/15 bg-white/5 text-[#E7E2D6]/70'
+                                            ? 'border-[#C08A3E] bg-[#C08A3E] font-medium text-white'
+                                            : 'border-white/15 bg-white/5 text-[#E7E2D6]/70'
                                             }`}
                                     >
                                         {item.shortName}

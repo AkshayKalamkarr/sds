@@ -1,3 +1,4 @@
+
 'use client';
 
 import React from 'react';
@@ -6,7 +7,6 @@ import Link from 'next/link';
 
 const PANELS = [
   {
-    sheet: '01',
     label: 'Architectural Design',
     alt: 'Modern architectural building facade',
     src: '/images/projects/TATAPOWERCOMPANYLIMITEDVERSOVA/3.png',
@@ -14,7 +14,6 @@ const PANELS = [
     priority: true,
   },
   {
-    sheet: '02',
     label: 'Interior Design',
     alt: "Interior of Ae'o Ward Village",
     src: '/images/portfolio/interior.jpeg',
@@ -22,7 +21,6 @@ const PANELS = [
     priority: true,
   },
   {
-    sheet: '03',
     label: 'Civil Construction',
     alt: 'Civil construction project',
     src: '/images/portfolio/civil.jpg',
@@ -31,44 +29,7 @@ const PANELS = [
   },
 ];
 
-function RegistrationMarks() {
-  const positions = [
-    'top-1.5 left-1.5',
-    'top-1.5 right-1.5 rotate-90',
-    'bottom-1.5 left-1.5 -rotate-90',
-    'bottom-1.5 right-1.5 rotate-180',
-  ];
-
-  return (
-    <>
-      {positions.map((pos) => (
-        <svg
-          key={pos}
-          className={`pointer-events-none absolute hidden h-4 w-4 text-[#E7E5DE]/80 mix-blend-difference sm:block ${pos}`}
-          viewBox="0 0 16 16"
-          fill="none"
-          aria-hidden="true"
-        >
-          <path
-            d="M8 0V16M0 8H16"
-            stroke="currentColor"
-            strokeWidth="1"
-          />
-          <circle
-            cx="8"
-            cy="8"
-            r="5"
-            stroke="currentColor"
-            strokeWidth="1"
-          />
-        </svg>
-      ))}
-    </>
-  );
-}
-
 function Panel({
-  sheet,
   label,
   alt,
   src,
@@ -99,12 +60,7 @@ function Panel({
           aria-hidden="true"
         />
 
-        <span className="absolute left-3 top-3 z-10 font-mono text-[11px] tracking-[0.15em] text-[#E7E5DE]">
-          {sheet}
-        </span>
-
-        <RegistrationMarks />
-
+        {/* Bottom title section */}
         <div className="absolute inset-x-0 bottom-0 z-10 flex items-center justify-between gap-2 border-t border-[#E7E5DE]/25 bg-[#1B1B18]/75 px-4 py-3 backdrop-blur-[2px]">
           <h3 className="text-base font-medium text-[#E7E5DE] sm:text-lg">
             {label}
@@ -141,12 +97,14 @@ export default function Portfolio() {
       </h2>
 
       <div className="grid grid-cols-1 gap-4 sm:gap-5 lg:grid-cols-12 lg:grid-rows-[minmax(220px,1fr)_minmax(220px,1fr)_auto] lg:gap-6">
+
         {PANELS.map((panel) => (
-          <Panel key={panel.sheet} {...panel} />
+          <Panel key={panel.label} {...panel} />
         ))}
 
         {/* Portfolio title block */}
         <div className="flex flex-col gap-6 border border-[#1B1B18]/15 bg-[#1B1B18] px-5 py-6 text-[#E7E5DE] sm:px-8 sm:py-8 lg:col-span-12 lg:flex-row lg:items-center lg:justify-between lg:px-10">
+
           <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:gap-8 lg:gap-10">
             <p className="max-w-md text-xl font-medium leading-snug sm:text-2xl">
               A portfolio built on scope, scale, and site.
