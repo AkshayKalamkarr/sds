@@ -183,7 +183,7 @@ function Navbar({ className }) {
                         onClick={() => toggleDropdown('about')}
                     >
                         <MobileMenuItem href="/about/sdsBharatInfratech" onClick={closeMenu}>
-                            Supreme Infrastructure
+                            SDS Bharat Infratech Pvt Ltd
                         </MobileMenuItem>
                         <MobileMenuItem href="/about/architecturalDesigns" onClick={closeMenu}>
                             Architectural Designs
