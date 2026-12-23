@@ -6,6 +6,7 @@ import { cn } from "@/lib/utils";
 import { ChevronDown, X, Menu as MenuIcon } from "lucide-react";
 import Image from "next/image";
 
+
 export function NavbarDemo() {
     return (
         <div className="relative w-full flex items-center justify-center">
@@ -64,6 +65,8 @@ function Navbar({ className }) {
         return () => window.removeEventListener("popstate", handleRouteChange);
     }, [closeMenu]);
 
+
+    
     return (
         <>
             <nav
