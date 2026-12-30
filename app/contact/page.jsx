@@ -316,9 +316,7 @@ export default function Contact() {
           >
             <CornerMarks color="#1B1F23" />
 
-            <p className="font-mono text-[11px] tracking-[0.25em] text-[#B4791E] mb-2">
-              SHEET A — REACH US
-            </p>
+         
             <h2 className="font-display font-semibold uppercase text-3xl text-[#1B1F23] mb-8">
               Contact Details
             </h2>
@@ -327,7 +325,7 @@ export default function Contact() {
               {[
                 {
                   Icon: FaMapMarkerAlt,
-                  label: "A. ADDRESS",
+                 
                   value: (
                     <>
                       Mayuresh Planet, 603, SDS BHARAT INFRATECH PVT LTD,
@@ -341,12 +339,12 @@ export default function Contact() {
                 },
                 {
                   Icon: FaPhone,
-                  label: "B. PHONE",
+                
                   value: <>+91 85912 69664</>,
                 },
                 {
                   Icon: FaEnvelope,
-                  label: "C. EMAIL",
+                 
                   value: <>contact@sdsbharatinfratech.com</>,
                 },
               ].map(({ Icon, label, value }, i) => (
@@ -368,7 +366,7 @@ export default function Contact() {
 
             <div className="mt-10 pt-8 border-t border-dashed border-[#D8D5CC]">
               <p className="font-mono text-[10px] tracking-[0.2em] text-[#8A93A0] mb-4">
-                D. FOLLOW THE PROJECT
+                FOLLOW THE PROJECT
               </p>
               <div className="flex gap-3">
                 {[
@@ -402,9 +400,7 @@ export default function Contact() {
           >
             <div className="flex items-center justify-between mb-8">
               <div>
-                <p className="font-mono text-[11px] tracking-[0.25em] text-[#B4791E] mb-2">
-                  SHEET B — YOUR MESSAGE
-                </p>
+                
                 <h2 className="font-display font-semibold uppercase text-3xl text-[#1B1F23]">
                   Send a Request
                 </h2>
@@ -546,9 +542,7 @@ export default function Contact() {
         >
           <div className="flex items-end justify-between mb-8 flex-wrap gap-4">
             <div>
-              <p className="font-mono text-[11px] tracking-[0.25em] text-[#B4791E] mb-2">
-                SHEET C — LOCATION
-              </p>
+             
               <h2 className="font-display font-semibold uppercase text-3xl md:text-4xl text-[#1B1F23]">
                 Site Plan
               </h2>
