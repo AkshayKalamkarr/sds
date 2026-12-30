@@ -342,7 +342,7 @@ export default function Contact() {
                 {
                   Icon: FaPhone,
                   label: "B. PHONE",
-                  value: <>+91 8591269664 &nbsp;/&nbsp; 022-40110378</>,
+                  value: <>+91 85912 69664</>,
                 },
                 {
                   Icon: FaEnvelope,
