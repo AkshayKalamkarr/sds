@@ -405,9 +405,6 @@ export default function Contact() {
                   Send a Request
                 </h2>
               </div>
-              <span className="hidden sm:block font-mono text-[10px] tracking-[0.2em] text-[#8A93A0] border border-[#D8D5CC] px-3 py-1.5">
-                FORM 01 / REV A
-              </span>
             </div>
 
             <form onSubmit={handleSubmit} className="space-y-7">

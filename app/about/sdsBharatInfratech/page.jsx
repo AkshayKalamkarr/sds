@@ -910,7 +910,7 @@ const AboutUsPage = () => {
 
                                         <div>
                                             <p className="text-xs font-bold uppercase tracking-[0.2em] text-amber-600">
-                                                Team Member
+                                                DIRECTOR
                                             </p>
 
                                             <p className="mt-1 text-[10px] font-medium text-slate-400 sm:text-xs">
@@ -920,9 +920,9 @@ const AboutUsPage = () => {
                                     </div>
 
                                     <h3 className="text-2xl font-black leading-tight text-slate-950 sm:text-3xl">
-                                        Team
+                                        Lakshminarayan 
                                         <span className="block">
-                                            Leadership
+                                        Pillai
                                         </span>
                                     </h3>
 
